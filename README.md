@@ -1,0 +1,2 @@
+# HoxicaNexusRealmServer-
+HoxicaNexusRealmServerの公式ホームページです。
