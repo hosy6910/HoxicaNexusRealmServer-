@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #2b2b2b;
+  color: #eee;
+}
+
+.hero {
+  background: linear-gradient(#3a7d44, #1f3d26);
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 6px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.primary {
+  background: #4caf50;
+}
+
+.discord {
+  background: #5865F2;
+}
+
+.line {
+  background: #06C755;
+}
+
+nav {
+  background: #111;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: #6cff6c;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+}
+
+.card {
+  background: #1f1f1f;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.connect-box {
+  background: #2a2a2a;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.note {
+  font-size: 14px;
+  color: #ccc;
+}
+
+footer {
+  background: #111;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
